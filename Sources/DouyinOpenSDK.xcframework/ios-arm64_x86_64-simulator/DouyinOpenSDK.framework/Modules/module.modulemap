@@ -1,0 +1,4 @@
+framework module DouyinOpenSDK {
+  umbrella header "DouyinOpenSDK.h"
+  export *
+}
